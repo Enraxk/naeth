@@ -31,6 +31,14 @@ módulo funcionando o tiene rollback inmediato.
 **Pila viva:** `naeth/up.ps1` (o `up.sh`). Visor + API en `127.0.0.1:8800`; MCP en loopback sin auth
 en `127.0.0.1:8801` (es por donde entra Claude Code, con `?s=code`).
 
+**Por dónde entra cada cliente**, que no es lo mismo: **Claude Code** (terminal y extensión de VS
+Code) va por loopback a `http://127.0.0.1:8801/mcp?s=code`, con el conector en el bloque global
+`mcpServers` de `~/.claude.json`; **claude.ai y la app de escritorio** van por
+`https://memory.enraxk.dev/mcp?s=web`, y su conector cuelga de la cuenta, no de esta máquina.
+⚠ El viejo `naeth-local.enraxk.dev` está MUERTO desde el cutover a CENIT del 17/07/2026. Si lo
+ves escrito en algún sitio, ese sitio está desactualizado: no lo copies. (Movido aquí desde el
+CLAUDE.md global el 05/11/2026.)
+
 **Tests del backend** (72 en `app/tests/`): el comando y sus cuatro trampas están en la skill
 `naeth-tests`; léela antes de lanzarlos. Lo que no puede esperar a leerla: **NUNCA `docker compose
 down`** para bajar el `db` del test. `--profile test down` baja la pila entera, api y viewer
