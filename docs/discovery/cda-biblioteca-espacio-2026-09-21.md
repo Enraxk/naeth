@@ -2,7 +2,7 @@
 
 Fecha: 21/09/2026, 19:00, en curso. Sale de la tarde del 21/09 en el chat «diseño CDA en Pencil»:
 la transición 7 quedó cerrada por la mañana (anexo Q de `cda-vista-diseno-2026-09-15.md`), la 6 pasó
-de reglas a un motor de físicas (lab `docs/lab/animacion/web/11-estanteria-con-fisicas.html`,
+de reglas a un motor de físicas (lab `labs/animacion/web/11-estanteria-con-fisicas.html`,
 Eneko: «esto sí se siente como físicas»), y a las 18:38 Eneko propuso convertir la biblioteca en algo
 parecido a un juego: «ir desbloqueando mejores estanterías dependiendo de la cantidad de libros que
 voy leyendo». A las 18:50 añadió el contexto que faltaba (ver «Lo que este documento no decide»).

@@ -145,8 +145,8 @@ puerta que esos dos interruptores existen para cerrar. Estrena `/api/authors` y 
 tenían endpoint desde los Pasos 10 y 7 y no llamaba nadie.
 
 La única stub que queda degrada con icono, explicación y badge. Lo pendiente está en
-[`../../docs/plan/pendientes.md`](../../docs/plan/pendientes.md), con el porqué de cada fase en
-[`../../docs/plan/plan-fases-2026-08-28.md`](../../docs/plan/plan-fases-2026-08-28.md).
+[`../../docs/planning/2026-08-28-plan-fases/pendientes.md`](../../docs/planning/2026-08-28-plan-fases/pendientes.md), con el porqué de cada fase en
+[`../../docs/planning/2026-08-28-plan-fases/plan-fases-2026-08-28.md`](../../docs/planning/2026-08-28-plan-fases/plan-fases-2026-08-28.md).
 
 **El campo de ruta de las dos vistas que editan metadatos** es un input libre con sugerencias
 (`components/PathField.svelte`, ranking en `lib/pathpick.ts`). Ordena las rutas que ya existen por

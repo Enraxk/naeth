@@ -47,9 +47,9 @@ Desktop.ini
 .idea/
 
 # Exportaciones crudas de Claude Design (handoff de marca del 26/08/2026): los logos derivados
-# ya viven en docs/img/*.svg; la exportacion (carpeta y zip) se queda en disco sin versionar.
-docs/handoff/*-handoff/
-docs/handoff/*-handoff.zip
+# ya viven en docs/assets/img/*.svg; la exportación (carpeta y zip) se queda en disco sin versionar.
+docs/archive/2026-08-28-simbolo-de-marca-handoff/*-handoff/
+docs/archive/2026-08-28-simbolo-de-marca-handoff/*-handoff.zip
 
 # Salida de la medida de peso de bench/peso (se regenera con el comando de su README).
 naeth/web/bench/peso/out/

@@ -249,7 +249,7 @@ No se ejecutó `npm install`, `npm run build` ni `npm run check`: habrían escri
 
 ## 8 · Qué pasó al ejecutarlo (mismo día, por la tarde)
 
-El plan de cierre ([`../plan/visor-v2-cierre.md`](../plan/visor-v2-cierre.md)) se ejecutó entero el
+El plan de cierre ([`../planning/2026-08-22-visor-v2-cierre/visor-v2-cierre.md`](../planning/2026-08-22-visor-v2-cierre/visor-v2-cierre.md)) se ejecutó entero el
 22/08/2026 y **el v2 sustituyó al v1 en los dos puertos**. Tres cosas de este diagnóstico salieron
 distintas al tocarlas, y son las que valen para la próxima vez:
 

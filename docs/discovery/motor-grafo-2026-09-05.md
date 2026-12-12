@@ -1,6 +1,6 @@
 # Qué motor aguanta el grafo vivo
 
-Fase 0 del plan `docs/plan/grafo-vivo-2026-09-05.md`. Medido el 05/09/2026 con
+Fase 0 del plan `docs/planning/2026-09-04-grafo/grafo-vivo-2026-09-05.md`. Medido el 05/09/2026 con
 `naeth/web/bench/motor.html` contra el corpus real de producción, en Chromium sobre este PC
 (monitor de 144 Hz).
 

@@ -1,8 +1,8 @@
 # Discovery: la vista CDA diseñada en Pencil, con animaciones propias
 
 Fecha: 15/09/2026, en curso. Brief y respuestas de Eneko en
-`docs/plan/cda-vista-diseno-brief-2026-09-14.md`. El `.pen` vivo es `docs/design/cda-ficha.pen`
-y sus exportaciones `docs/design/exports/*.png`.
+`docs/planning/2026-09-14-cda-vista-diseno/cda-vista-diseno-brief-2026-09-14.md`. El `.pen` vivo es `docs/planning/2026-09-14-cda-vista-diseno/cda-ficha.pen`
+y sus exportaciones `docs/planning/2026-09-14-cda-vista-diseno/exports/*.png`.
 
 Las ocho secciones del entregable se escriben al cerrar la discovery. Lo que hay hoy es el anexo A,
 escrito a las 17:50 mientras se itera la pieza 2 (la tira V2e), porque la referencia de JetBrains
@@ -57,7 +57,7 @@ https://plugins.jetbrains.com/docs/intellij/inlay-hints.html. Consultadas el 15/
 
 ## Anexo B · Decisiones de la pieza 2 (15/09/2026, 19:15, AskUser)
 
-Sobre `docs/design/exports/P2-V2e-v2.png`, `P2-V2e-dudas.png` y `P2-V2e-v3.png`:
+Sobre `docs/planning/2026-09-14-cda-vista-diseno/exports/P2-V2e-v2.png`, `P2-V2e-dudas.png` y `P2-V2e-v3.png`:
 
 1. **Al hacer scroll se quedan fijas dos filas**: la firma del bloque y la sección de la doc en la
    que estás (`Notes · por qué devuelve el digest`), cada una con sus líneas a la derecha. Clic en
@@ -79,7 +79,7 @@ biblioteca.
 
 ## Anexo C · Decisiones de la pieza 3, anotaciones y nota de prosa (15/09/2026, 21:35)
 
-Sobre `docs/design/exports/P3-V1-cuaderno.png`, `P3-V2-en-linea.png`, `P3-V3-hilo.png` y sus
+Sobre `docs/planning/2026-09-14-cda-vista-diseno/exports/P3-V1-cuaderno.png`, `P3-V2-en-linea.png`, `P3-V3-hilo.png` y sus
 `*-pulido.png`. Lo que dijo Eneko: V1 "limpio y fácil de entender, puede ser una opción base"; V2
 "puede ser muy interesante y útil, así se sabe perfectamente dónde está y por qué"; V3 "solo me
 parece útil si acabo teniendo un modelo en local que me responda". Y "les falta una pulidita a las
@@ -149,7 +149,7 @@ moodboards de Unsplash en el lienzo (lomos, colecciones, pilas). Lo que queda:
   Tapa con degradado de luz y pliegue donde dobla, tapa de 3 px de gruesa en el canto, ceja de 2 px
   en el lomo, curva del lomo con sombra y brillo fino. **Sin sombra** (B1): la tapa de abajo oscura
   es el apoyo. La sombra suave queda solo para el libro que se levanta al pasar el ratón.
-- **Lomo**: el lockup del proyecto como título (Naeth, `docs/img/naeth-lockup-dark.svg`); los
+- **Lomo**: el lockup del proyecto como título (Naeth, `docs/assets/img/naeth-lockup-dark.svg`); los
   proyectos sin lockup, símbolo más nombre. A la derecha, las cifras: leyendo, «24 capítulos · 131
   páginas» y debajo «vas por la página 44 del capítulo 9»; sin empezar, solo la primera línea; por
   llegar, la sub-fase.
@@ -165,7 +165,7 @@ moodboards de Unsplash en el lienzo (lomos, colecciones, pilas). Lo que queda:
 
 Aparcado, en la lista: la portada al elegir un libro, con más información, y la animación de
 abrirlo hacia el índice; el color de familia debería salir del logo; los logos de los demás
-proyectos van a `docs/design/assets/logos/` cuando Eneko los copie.
+proyectos van a `docs/planning/2026-09-14-cda-vista-diseno/assets/logos/` cuando Eneko los copie.
 
 Siguiente: la pila con este libro.
 
@@ -469,7 +469,7 @@ animejs.com y el código de `juliangarnier/anime` (v4.5.0, 22/06/2026, 27 KB mod
   contratapa a −20, lomo y canto de 40) y el giro final para que asome el canto; el contenido se lo
   inventó y el formato de componente no vale tal cual.
 - **Estado al cerrar el 18/09 (22:25)**: la transición 5 NO está cerrada. Hay dos prototipos en
-  `docs/design/prototipos/`: `sacar-el-libro-v1-css.html` (caja CSS, fases por clase) y
+  `docs/planning/2026-09-14-cda-vista-diseno/prototipos/`: `sacar-el-libro-v1-css.html` (caja CSS, fases por clase) y
   `sacar-el-libro.html` (Anime.js 4.5, `createTimeline`, un solo objeto por libro, vuelta por
   `reverse()`, `seek()` para parar en cualquier punto), más el prompt para Claude Design. A Eneko no
   le convence ninguno: «por hoy guardamos y mañana investigamos a fondo sobre animaciones y
@@ -479,11 +479,11 @@ animejs.com y el código de `juliangarnier/anime` (v4.5.0, 22/06/2026, 27 KB mod
 ## Anexo O · La transición 5 escrita fase a fase tras la investigación de animación (19/09/2026, 15:10)
 
 Sale de [`animacion-en-codigo-2026-09-19.md`](animacion-en-codigo-2026-09-19.md) (§1 reglas, §3 y §4
-Anime.js, §6 rendimiento, §8 el libro) y de los labs de `docs/lab/animacion/`. Es una
+Anime.js, §6 rendimiento, §8 el libro) y de los labs de `labs/animacion/`. Es una
 **especificación para el prototipo v3, con los números marcados como «propuesta» hasta que Eneko
 los vea en los labs**; no es el v3.
 
-**Autopsia de los dos prototipos del 18/09, en números** (`docs/design/prototipos/`):
+**Autopsia de los dos prototipos del 18/09, en números** (`docs/planning/2026-09-14-cda-vista-diseno/prototipos/`):
 
 | Defecto que dijo Eneko | Qué era, medido |
 |---|---|
@@ -540,7 +540,7 @@ arrastra en vez de pulsarse (lab 13), y si la luz por ángulo es lo que le falta
   a la transición 5, que ahora tiene dos orígenes: la mesa (tumbado) y la estantería (de pie, sale
   inclinándose por arriba).
 - **Encargo a Tania** (artista 3D en formación, 3ds Max; es su primer encargo real):
-  [`docs/design/brief-tania-2026-09-20.md`](../design/brief-tania-2026-09-20.md) y la página con
+  [`docs/planning/2026-09-14-cda-vista-diseno/brief-tania-2026-09-20.md`](../planning/2026-09-14-cda-vista-diseno/brief-tania-2026-09-20.md) y la página con
   las referencias `https://claude.ai/artifact/EwMhvhcagb4QytYQ2KY4LL`. Cuatro entregas en orden:
   (1) ficha de cámara y luz (focal → `perspective = ancho × focal / 36`; los 5200 px del prototipo
   eran un 73 mm), (2) dos o tres composiciones de la biblioteca a 2560×1440 y una con veinte
@@ -562,7 +562,7 @@ motor con colisiones (queda escrito como «no ahora»). Pulsar un libro lo saca 
 sola secuencia: las transiciones 5 y 6 del plan se funden, y cerrar y dejar es la 6 nueva. Sin
 avatar ni silla: el que está delante de la estantería es el usuario. Encargos 2 y 3 de Tania
 reescritos en el brief; sus otras dudas (motor de render, texturas como seis imágenes planas)
-respondidas ahí, con seis plantillas PNG en `docs/design/tania/plantillas/`.
+respondidas ahí, con seis plantillas PNG en `docs/planning/2026-09-14-cda-vista-diseno/tania/plantillas/`.
 
 **Respuestas de Eneko a los labs (20/09/2026, 20:17, en Helium a 144 Hz):**
 

@@ -30,12 +30,12 @@
    * cambia, hay que cambiarlo en todos estos sitios:
    *
    *   simbolo  este fichero · el data URI del favicon (`index.html`, que no puede referenciar un
-   *            fichero porque la raiz de `dist/` no la sirve nadie) · `docs/img/naeth-symbol*.svg`
+   *            fichero porque la raiz de `dist/` no la sirve nadie) · `docs/assets/img/naeth-symbol*.svg`
    *            · fuera de este repo, `F:\src\CCDmods\mods\cuadro\hooks\logo.ts` (el aviso de
    *            checkpoint pendiente en la banda de Claude Code Desktop, desde el 13/10/2026)
-   *   lockup   este fichero · `docs/img/naeth-lockup*.svg`, que es lo que el README pinta como H1
+   *   lockup   este fichero · `docs/assets/img/naeth-lockup*.svg`, que es lo que el README pinta como H1
    *
-   * Los `.svg` de `docs/img/` existen por partida doble (claro y oscuro) porque un SVG cargado a
+   * Los `.svg` de `docs/assets/img/` existen por partida doble (claro y oscuro) porque un SVG cargado a
    * traves de `<img>` NO hereda `currentColor`: fuera del visor la marca no puede tomar la tinta
    * del texto y hay que escribirle los dos valores a los que esa tinta resuelve.
    * Comprobado el 28/08/2026 que todas las copias son identicas caracter a caracter.

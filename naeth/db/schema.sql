@@ -28,7 +28,7 @@ CREATE TABLE IF NOT EXISTS memory (
     -- Resumen corto ESCRITO A MANO (fase 4, 28/08/2026). `memory_search` devuelve esto en vez
     -- del contenido entero: la busqueda da el mapa y `memory_get` sigue trayendo el terreno.
     -- El tope de 300 esta MEDIDO sobre 24 digests reales (212-296, mediana 267), no elegido:
-    -- ver docs/plan/fase-4-0-tope-y-prioridad.md. Se empieza apretado porque relajar el CHECK
+    -- ver docs/planning/2026-08-28-plan-fases/fase-4-0-tope-y-prioridad.md. Se empieza apretado porque relajar el CHECK
     -- despues es gratis y apretarlo obligaria a reeditar a mano.
     -- ⚠ Esto solo se aplica en una base NUEVA. En una que ya exista, migrations/006-digest.sql,
     -- y ahi esta el porque `finally` va PRIMERO y el PC despues.

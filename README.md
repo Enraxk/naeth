@@ -7,13 +7,13 @@
   does not inherit the document's colour, so the mark cannot take the ink of the text the way it
   does inside the viewer. These are the same two values that ink resolves to.
 -->
-# <picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/naeth-lockup-dark.svg"><img src="docs/img/naeth-lockup.svg" alt="Naeth" height="38"></picture>
+# <picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/img/naeth-lockup-dark.svg"><img src="docs/assets/img/naeth-lockup.svg" alt="Naeth" height="38"></picture>
 
 Portable, append-only memory for AI agents, exposed over the Model Context Protocol.
 
 It runs in production on a single node and is used every day from Claude Code and claude.ai. Same memory, same graph, whichever client is asking.
 
-[![Overview of naeth: clients, the path of one query through hybrid retrieval, the data model and the append-only versioning](docs/img/naeth-overview.png)](docs/img/naeth-overview.png)
+[![Overview of naeth: clients, the path of one query through hybrid retrieval, the data model and the append-only versioning](docs/assets/img/naeth-overview.png)](docs/assets/img/naeth-overview.png)
 
 <sub>Clients, the path of one query, the data model and the versioning. Click to open it at full size.</sub>
 
@@ -148,14 +148,14 @@ environment that matters.
 
 ## Writing
 
-- [Putting an MCP server behind a real identity provider](docs/mcp-behind-a-real-idp.md).
+- [Putting an MCP server behind a real identity provider](docs/references/mcp-behind-a-real-idp.md).
   What I found moving identity out to a central provider: the constraint that you cannot put
   a redirect-based auth proxy in front of `/mcp`, the specification requirement I turned out
   not to have, and three things I only learned by measuring real traffic.
-- [How this project kept changing its mind](docs/retrospective.md). Ten things I believed and
+- [How this project kept changing its mind](docs/references/retrospective.md). Ten things I believed and
   then stopped believing, and what each correction cost. Includes the authorization server I
   built and then deleted.
-- [Centralisation and hardening of self-hosted MCP servers](docs/mcp-auth-centralisation-research.en.md).
+- [Centralisation and hardening of self-hosted MCP servers](docs/reports/2026-07-07-seguridad-mcp/mcp-auth-centralisation-research.en.md).
   A commissioned research report, kept verbatim as reference. Not my writing, and labelled as
   such.
 

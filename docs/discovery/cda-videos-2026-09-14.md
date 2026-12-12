@@ -18,7 +18,7 @@ sin más preguntas. Los números medidos van antes que la prosa.
 Máquina: Ryzen 7 5800X (8 núcleos, 16 hilos), 64 GB de RAM, RTX 3070 con 8.192 MiB de los que el
 escritorio ocupa 1.670 (`nvidia-smi`, 13:04), 984 GB libres en C: y 231 en F:. Bloque de prueba:
 `memory_search`, `naeth/app/mcp_server.py:384-443`, que es el ejemplo canónico 5.3 de la guía
-(`docs/guia-documentacion.md:168-211`).
+(`docs/references/guia-documentacion.md:168-211`).
 
 | Pieza | Herramienta y versión | Resultado medido (14/09/2026) |
 |---|---|---|
@@ -49,10 +49,10 @@ es la recomendada para ti.
 ### 1.1 En CDA (planificado, no implementado)
 
 - **CDA no existe en código.** `grep -rn "code_block\|code_search\|code_get\|code_annotation" naeth/ | grep -v node_modules | grep -v dist/` devuelve cero. No hay migración `007-code.sql` (`ls naeth/db/migrations/` → 002 a 006). Verificado en el plan hasta la sub-fase 2 (`docs/plan/biblioteca-codigo-fase2-2026-09-10.md:440`, `:461`, `:484`); no hay "Verificado en la sub-fase 3" ni superior (`grep -n "Verificado en la sub-fase"`).
-- **Lo que el modelo del plan sí da a un vídeo**, columna por columna (`docs/plan/biblioteca-codigo-fase2-2026-09-10.md:55-77`): `symbol` (`:62`), `kind` (`:63`), `signature` (`:65`), `lineno`/`endlineno` (`:66`), `doc` tal cual (`:67`), `doc_lang` y `doc_translated` (`:68-69`), `source` entero (`:70`), `commit` y `file_sha256` (`:71-72`), `content_hash` (`:73`), `is_current` (`:77`). La versión la da `(repo, symbol, extracted_at)` sin tabla de supersesión (`:80-81`).
+- **Lo que el modelo del plan sí da a un vídeo**, columna por columna (`docs/planning/2026-09-10-cuaderno-y-biblioteca-codigo/biblioteca-codigo-fase2-2026-09-10.md:55-77`): `symbol` (`:62`), `kind` (`:63`), `signature` (`:65`), `lineno`/`endlineno` (`:66`), `doc` tal cual (`:67`), `doc_lang` y `doc_translated` (`:68-69`), `source` entero (`:70`), `commit` y `file_sha256` (`:71-72`), `content_hash` (`:73`), `is_current` (`:77`). La versión la da `(repo, symbol, extracted_at)` sin tabla de supersesión (`:80-81`).
 - **Las anotaciones** (`:85-93`): `block_id`, `memory_id` nullable a `memory(id)` (`:89`), `kind` en `important | summary | note | link` (`:90`), `text` (`:91`), `author` (`:92`). Son las aristas prosa-código del grafo (`:95`).
 - **Lo que las tools devolverán** (`:263-279`): `code_search` da símbolo, fichero, líneas, primera frase de `doc`, `doc_lang` y si está al día (`:272-274`); `code_get` trae doc, fuente y anotaciones (`:281`).
-- **La materia prima del guion ya tiene forma.** Las siete piezas de `Notes:` (`docs/guia-documentacion.md:42-48`): porqué, alternativa descartada, incidente con fecha, número medido, lo que NO hace, aviso `⚠`, referencia cruzada. Es literalmente la escaleta de un vídeo. Y cuando un porqué no está registrado, la guía obliga a decirlo (`:49-50`), que es lo que el guion tiene que heredar.
+- **La materia prima del guion ya tiene forma.** Las siete piezas de `Notes:` (`docs/references/guia-documentacion.md:42-48`): porqué, alternativa descartada, incidente con fecha, número medido, lo que NO hace, aviso `⚠`, referencia cruzada. Es literalmente la escaleta de un vídeo. Y cuando un porqué no está registrado, la guía obliga a decirlo (`:49-50`), que es lo que el guion tiene que heredar.
 - **griffe ya da lo estructural** sin importar el código: `kind`, `lineno`, `endlineno`, `docstring`, `parameters`, `returns`, `decorators` y `git_info` con `commit_hash` (`docs/discovery/biblioteca-codigo-2026-09-10.md:134-137`). Hoy hay 131 símbolos Python con Doc y más de cinco líneas (`:229`, `:387`).
 
 ### 1.2 En el código vivo de Naeth

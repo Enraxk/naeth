@@ -32,7 +32,7 @@ labs, que es la parte que decide. Se apunta así para no inventar horas.
 (descargado entero al scratchpad de la sesión el 19/09: 70 ficheros, 13.756 líneas). Lo que no se ha
 ejecutado lleva `⚠ sin verificar`. El soporte de navegadores lleva fecha.
 
-Entregables: este documento; el laboratorio en [`../lab/animacion/`](../lab/animacion/) (`web/`
+Entregables: este documento; el laboratorio en [`../../labs/animacion/`](../../labs/animacion/) (`web/`
 por técnica, `animejs/` por módulo); la skill `~/.claude/skills/animejs/`; la revisión de
 `craft-ui/references/animation-guide.md`; el anexo O de la discovery de CDA con el storyboard de la 5.
 
@@ -93,13 +93,13 @@ son 461 líneas: se lee entera.
 - Los monitores: 2560×1440 a 144 Hz (principal), 1920×1080 (secundaria).
 - ⚠ El panel integrado pinta un fichero local como instantánea `data:` y **no carga los `.js` y
   `.css` relativos**. Por eso el laboratorio se sirve por HTTP: `lab-animacion` en
-  `.claude/launch.json` (`python -m http.server 5181 --directory docs/lab`; ese fichero no está versionado, cae bajo el `*.json` del `.gitignore`), y las páginas se abren
+  `.claude/launch.json` (`python -m http.server 5181 --directory labs`; ese fichero no está versionado, cae bajo el `*.json` del `.gitignore`), y las páginas se abren
   en `http://localhost:5181/animacion/...`. El lab de Svelte va aparte, en `naeth/web/bench/`,
   servido por Vite en el 5180 (`/bench/<x>.html` con su `.ts` al lado, como los bancos del grafo).
 
 ### 0.3 El medidor y la plantilla
 
-[`00-medidor.js`](../lab/animacion/00-medidor.js): mide **fotogramas perdidos**, no fps de media.
+[`00-medidor.js`](../../labs/animacion/00-medidor.js): mide **fotogramas perdidos**, no fps de media.
 Un contador de fps a 144 marca 140 y esconde un tirón de 40 ms cada dos segundos, que es justo lo
 que se nota en una transición. Estima el periodo del monitor con la mediana de los intervalos del
 primer segundo (no hay API que lo diga), cuenta como perdido cada fotograma cuyo intervalo pasa de
@@ -112,11 +112,11 @@ Primera medida, en el navegador integrado, con la plantilla (una caja 600 px por
 primer fotograma tras el clic, cuando se crea la animación: se verá en todos los labs y hay que
 descontarlo o mirar si desaparece con `will-change`.
 
-[`00-lab.js`](../lab/animacion/00-lab.js): la barra común (velocidad 0,25× a 4×, interruptor de
+[`00-lab.js`](../../labs/animacion/00-lab.js): la barra común (velocidad 0,25× a 4×, interruptor de
 reduced-motion **simulado** con `data-reduced` en `<html>`, reset del medidor, pie con el navegador y
-el viewport). [`00-lab.css`](../lab/animacion/00-lab.css): la mesa oscura de CDA y la caja
+el viewport). [`00-lab.css`](../../labs/animacion/00-lab.css): la mesa oscura de CDA y la caja
 «pregunta aislada», que va arriba en cada lab para que Eneko responda sí o no.
-[`00-plantilla.html`](../lab/animacion/00-plantilla.html): el esqueleto que se copia.
+[`00-plantilla.html`](../../labs/animacion/00-plantilla.html): el esqueleto que se copia.
 
 ---
 
@@ -217,7 +217,7 @@ tiempo (pausar, invertir, scrubber), y hasta 2024 no valía para `display`. Hoy 
 `display` cambia al 0 % y al salir al 100 %, para que el elemento esté visible toda la transición;
 y **`@starting-style`** (misma fecha, Safari 17.5) da el estado de partida a un elemento que acaba
 de aparecer, que es lo que faltaba para que una entrada tuviera transición. El visor ya lo usa
-(`Header.svelte:155-157`, desde `fe38975`). Lab [`web/01`](../lab/animacion/web/01-css-transition.html):
+(`Header.svelte:155-157`, desde `fe38975`). Lab [`web/01`](../../labs/animacion/web/01-css-transition.html):
 la misma caja por `transition` y por `@keyframes` interrumpidas a mitad, y una tarjeta con
 `display:none` real que entra y sale sin JS.
 
@@ -233,7 +233,7 @@ saltar: sirve para animar un ángulo o un color que después usan varias reglas.
 (Baseline diciembre 2023: Chrome 113, Firefox 112, Safari 17.2) admite una curva de muchos puntos, y
 con eso **un muelle muestreado cabe en CSS puro** (Comeau, «Springs and Bounces in Native CSS»): se
 simula el muelle en JS una vez, se sacan 60 puntos, y el resto es `transition`. Lab
-[`web/02`](../lab/animacion/web/02-css-keyframes.html): las cuatro cosas en cuatro filas; el muelle
+[`web/02`](../../labs/animacion/web/02-css-keyframes.html): las cuatro cosas en cuatro filas; el muelle
 `linear()` (stiffness 170, damping 14) sale con 61 puntos y 1.117 ms hasta asentarse, al lado del
 `cubic-bezier(.34,1.56,.64,1)` del visor para ver la diferencia entre un rebote de física y uno
 dibujado.
@@ -254,7 +254,7 @@ fotograma, y en Chromium en el compositor si solo toca `transform`/`opacity` (�
 conocimiento de la implementación, no lo dice MDN). El gemelo en JS es `new ScrollTimeline({source,
 axis})` y `new ViewTimeline({subject, axis, inset})` pasados como `timeline` a `element.animate`.
 Para CDA: el minimapa del libro y cualquier «al pasar por aquí, X». Lab
-[`web/03`](../lab/animacion/web/03-scroll-driven.html): dos columnas iguales, una por CSS y otra
+[`web/03`](../../labs/animacion/web/03-scroll-driven.html): dos columnas iguales, una por CSS y otra
 por JS+WAAPI, con barra de progreso y tarjetas que entran por `view()`.
 
 **View Transitions** (`document.startViewTransition(cb)`; Baseline octubre 2025: Chrome 111,
@@ -269,7 +269,7 @@ Lo que hace bien: continuidad entre dos DOM que no tienen nada que ver, sin calc
 no puede: **las instantáneas son imágenes planas**; no hay caras ocultas, no hay 3D, y el objeto
 que «vuela» es una foto que cambia de tamaño. Para el libro sirve donde hay un cambio de vista
 (portada → índice → página), no para el vuelo. Lab
-[`web/04`](../lab/animacion/web/04-view-transitions.html): la pila y la portada como dos DOM
+[`web/04`](../../labs/animacion/web/04-view-transitions.html): la pila y la portada como dos DOM
 distintos, con el lomo de Naeth y la portada compartiendo `view-transition-name: naeth`, para ver
 exactamente cómo se ve «una foto que se estira».
 
@@ -298,7 +298,7 @@ Dos cosas que MDN dice y conviene grabarse:
   otra posterior tapa del todo (`replaceState: 'removed'`), salvo que se llame a `persist()`.
 - Es «una de las formas más eficientes de animar en la web» porque `transform` y `opacity` van al
   compositor: **con el hilo principal bloqueado, la animación sigue**. Lab
-  [`web/05`](../lab/animacion/web/05-waapi-nativa.html): la misma caja por WAAPI y por rAF con
+  [`web/05`](../../labs/animacion/web/05-waapi-nativa.html): la misma caja por WAAPI y por rAF con
   el mismo bezier resuelto a mano, y un botón que bloquea el hilo 40 ms de cada 50 durante 3 s.
   Con `reverse()`, `pause`, scrubber por `currentTime`, y `composite: 'add'`.
 
@@ -312,7 +312,7 @@ es rAF leyendo `currentTime`).
 
 Sin librería, para lo que no es una propiedad CSS: canvas, un número en pantalla, la física de un
 arrastre, o cuando hay que decidir algo en cada fotograma. Tres reglas, las tres en el lab
-[`web/06`](../lab/animacion/web/06-raf.html) una al lado de otra: **nunca «x += 4 por fotograma»**
+[`web/06`](../../labs/animacion/web/06-raf.html) una al lado de otra: **nunca «x += 4 por fotograma»**
 (a 144 Hz va 2,4 veces más rápido que a 60), sino `x = f(t)` con el tiempo real; **la física a paso
 fijo con acumulador** (simular a 240 Hz en pasos de 1/240 s las veces que haga falta por fotograma,
 e interpolar el resto), que es lo que hacen Anime.js `createSpring` y `svelte/motion`; y **el bucle
@@ -392,7 +392,7 @@ por fotograma; animar acciones de teclado; animar al cargar.
 
 ## 3 · Anime.js, el motor (19/09; estimado 2 h; real: commit `ff10113` a las 14:43)
 
-Leído en `src/` de v4.5.0 y probado en seis labs (`docs/lab/animacion/animejs/01` a `06`). Todo
+Leído en `src/` de v4.5.0 y probado en seis labs (`labs/animacion/animejs/01` a `06`). Todo
 lo de abajo lleva `fichero:línea`.
 
 ### 3.1 Tres hallazgos que cambian lo de ayer

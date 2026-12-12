@@ -3,8 +3,8 @@
 **Abierto el 02/10/2026. En curso: sub-fase 2.1.** Paso 2 de 3 de la visión de Naeth (Naeth
 `7724e0d5`): (1) entrevista, hecha el 02/10; (2) este documento; (3) Agora revisa sus conclusiones
 (sección 8). Después, un roadmap por horizontes sustituye a
-[`../plan/roadmap-producto-2026-09-09.md`](../plan/roadmap-producto-2026-09-09.md) y a
-[`../plan/mapa.md`](../plan/mapa.md).
+[`../planning/2026-09-06-mapa-y-roadmap/roadmap-producto-2026-09-09.md`](../planning/2026-09-06-mapa-y-roadmap/roadmap-producto-2026-09-09.md) y a
+[`../planning/2026-09-06-mapa-y-roadmap/mapa.md`](../planning/2026-09-06-mapa-y-roadmap/mapa.md).
 
 **Horas de las medidas.** Las de la sesión 1 se tomaron entre las 14:00 y las 14:11 del 02/10/2026 según el reloj de la sesión; una primera versión de este anexo traía horas sueltas de 14:10 a 14:30 escritas a ojo, sin reloj, y se corrigieron.
 

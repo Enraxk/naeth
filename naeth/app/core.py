@@ -112,7 +112,7 @@ def content_hash(title: str | None, content: str) -> str:
 # ============================================================
 #: Tope del digest, en caracteres. El mismo numero que el CHECK de la columna (migracion 006).
 #: MEDIDO, no elegido: 24 digests reales sobre notas de 590 a 7.569 caracteres quedaron en 212-296.
-#: Ver docs/plan/fase-4-0-tope-y-prioridad.md.
+#: Ver docs/planning/2026-08-28-plan-fases/fase-4-0-tope-y-prioridad.md.
 DIGEST_MAX = 300
 
 

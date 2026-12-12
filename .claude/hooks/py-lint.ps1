@@ -93,7 +93,7 @@ $lines = @(($dout | Out-String).Trim() -split "`r?`n" | Where-Object { $_ -match
 if ($lines.Count -eq 0) { exit 0 }
 $show = $lines | Select-Object -First 12 | ForEach-Object { $_ -replace '^.*\\naeth\\', 'naeth\' }
 $resto = $lines.Count - $show.Count
-$msg = "py-lint (aviso, no bloquea): en este fichero hay $($lines.Count) simbolo(s) sin docstring o con Args: incompleto segun la guia (F:\src\Naeth\docs\guia-documentacion.md). " +
+$msg = "py-lint (aviso, no bloquea): en este fichero hay $($lines.Count) simbolo(s) sin docstring o con Args: incompleto segun la guia (F:\src\Naeth\docs\references\guia-documentacion.md). " +
        "Si has tocado alguno, documentalo en este mismo turno: resumen de una linea, Args: solo lo que la firma no explica, Returns:, y Notes: al final con el porque.`n" +
        (($show) -join "`n")
 if ($resto -gt 0) { $msg += "`n... y $resto mas" }

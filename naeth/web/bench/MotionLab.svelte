@@ -40,7 +40,7 @@
   let via = $state<'css' | 'tick'>('css')
   let cara = $state(false)
 
-  // Medidor mínimo: fotogramas perdidos en los últimos 5 s (el de docs/lab no se puede importar
+  // Medidor mínimo: fotogramas perdidos en los últimos 5 s (el de labs/animacion no se puede importar
   // desde aquí: Vite no sirve ficheros fuera de naeth/web).
   let perdidos = $state(0)
   let hz = $state(0)

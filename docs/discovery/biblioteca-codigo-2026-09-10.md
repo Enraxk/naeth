@@ -1,8 +1,8 @@
 # Biblioteca de código: discovery
 
 **Fecha**: jueves 10/09/2026, de 19:04 a 20:00.
-**Sustituye el marco de** [`../plan/cuaderno-codigo-fase1-2026-09-10.md`](../plan/cuaderno-codigo-fase1-2026-09-10.md) y
-[`../plan/cuaderno-codigo-fase2-2026-09-10.md`](../plan/cuaderno-codigo-fase2-2026-09-10.md), que se
+**Sustituye el marco de** [`../planning/2026-09-10-cuaderno-y-biblioteca-codigo/cuaderno-codigo-fase1-2026-09-10.md`](../planning/2026-09-10-cuaderno-y-biblioteca-codigo/cuaderno-codigo-fase1-2026-09-10.md) y
+[`../planning/2026-09-10-cuaderno-y-biblioteca-codigo/cuaderno-codigo-fase2-2026-09-10.md`](../planning/2026-09-10-cuaderno-y-biblioteca-codigo/cuaderno-codigo-fase2-2026-09-10.md), que se
 escribieron para un "cuaderno" de fichas y quedaron reencuadrados a las 18:38. Lo que de ellos sigue
 valiendo se cita; lo demás no se repite.
 **Qué es**: fase 1 de la metodología, investigación antes de tocar nada, con el marco que Eneko dio a las
@@ -377,12 +377,12 @@ vagas, y la de §2 es concreta porque sale de sus docstrings y no de adjetivos.
 **Lo que decidió él, a las 19:36 del 10/09**:
 
 - **La guía de §2 se decidió viendo tres funciones reescritas**
-  ([`../plan/biblioteca-codigo-tres-docstrings-2026-09-10.md`](../plan/biblioteca-codigo-tres-docstrings-2026-09-10.md))
-  y el [espectro de estilos](../plan/biblioteca-codigo-espectro-estilos-2026-09-10.md) sobre
+  ([`../planning/2026-09-10-cuaderno-y-biblioteca-codigo/biblioteca-codigo-tres-docstrings-2026-09-10.md`](../planning/2026-09-10-cuaderno-y-biblioteca-codigo/biblioteca-codigo-tres-docstrings-2026-09-10.md))
+  y el [espectro de estilos](../planning/2026-09-10-cuaderno-y-biblioteca-codigo/biblioteca-codigo-espectro-estilos-2026-09-10.md) sobre
   `claim_batch` y una utilidad de Yogin. **Cerrada a las 20:26**: sintaxis Google; la narrativa en
   `Notes:` al final; `Example:` con doctest en utilidades puras; castellano con tildes corrigiendo lo
   viejo al tocarlo; cabecera de fichero en todos (`@fileoverview` en JS). Texto completo y ejemplos
-  canónicos en [`../guia-documentacion.md`](../guia-documentacion.md); resumen operativo en el
+  canónicos en [`../references/guia-documentacion.md`](../references/guia-documentacion.md); resumen operativo en el
   `CLAUDE.md` global.
 - **Filtro de entrada: tiene Doc y más de 5 líneas.** Hoy, 131 símbolos Python. Lo importante es marca,
   no filtro.
