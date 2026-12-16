@@ -32,14 +32,23 @@
 #    resetear la lista de volúmenes entera pero no retirar uno solo, y aquí `web/dist` no existe:
 #    Docker crearía un directorio vacío y lo montaría encima del build. Con dos rutas, ese
 #    directorio vacío queda ahí sin que nadie lo mire.
+#
+# 4. LA `/api` DEL `api` EN SOLO LECTURA Y EL `viewer` SOLO DETRÁS DE CADDY. Añadido el 16/12/2026
+#    (F0 de la prueba de Hermes): el 8800 lo alcanza cualquier proceso del host sin login, y el
+#    `viewer`, por su IP de Docker, servía el CRUD y `/mcp` sin pasar por Caddy. Con
+#    `NAETH_API_READONLY` el `api` contesta 403 a todo lo que escribe en `/api/`; con
+#    `NAETH_VIEWER_GATE` el `viewer` contesta 403 a todo lo que no traiga la cabecera que pone
+#    Caddy, salvo `/healthz`. Ver `app/gate.py`. El secreto lo exporta `up.sh` desde SOPS.
 services:
   api:
     command: uvicorn app.api:app --host 0.0.0.0 --port 8000
     environment:
       NAETH_VIEWER_DIR: /srv/viewer-build
+      NAETH_API_READONLY: "1"
 
   viewer:
     command: uvicorn app.api:app --host 0.0.0.0 --port 8000
     environment:
       NAETH_VIEWER_DIR: /srv/viewer-build
+      NAETH_VIEWER_GATE: ${NAETH_VIEWER_GATE:?falta NAETH_VIEWER_GATE (usa up.sh)}
     ports: !reset []

@@ -31,6 +31,7 @@ fi
 . "$cenit/core/lib/sops-env.sh"
 sops_export "$cenit/secrets/cenit-data.enc.env"     # CENIT_DB_PASSWORD
 sops_export "$cenit/secrets/naeth-oidc.enc.env"     # OIDC_CLIENT_ID / OIDC_CLIENT_SECRET
+sops_export "$cenit/secrets/naeth-viewer-gate.enc.env"  # NAETH_VIEWER_GATE (F0b, 16/12/2026)
 unset SOPS_AGE_KEY
 
 # Host público. Es el MISMO en ambos nodos (memory.enraxk.dev): el connector móvil (8.6)
@@ -46,5 +47,5 @@ if [ "${1:-}" = "--build" ]; then
 fi
 docker compose $COMPOSE up -d $SERVICES
 
-unset CENIT_DB_PASSWORD OIDC_CLIENT_ID OIDC_CLIENT_SECRET
+unset CENIT_DB_PASSWORD OIDC_CLIENT_ID OIDC_CLIENT_SECRET NAETH_VIEWER_GATE
 echo "Naeth (módulo memory) levantado en este nodo. base_url=$OAUTH_BASE_URL"
